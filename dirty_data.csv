@@ -1,0 +1,12 @@
+Name,Age,Salary,Hire Date,Department
+ Alice ,25,50000,2021-05-10, HR
+Bob,thirty,unknown,2020-08-15,IT
+Charlie,35,70000,2019/07/01, Finance
+David,,65000,2022-01-20,Sales
+Eve,28,n/a,2021-11-05, HR
+Frank,40,90000,March 3 2018,IT
+ Alice ,25,50000,2021-05-10, HR
+Grace,29,,2020-12-01,Finance
+Henry,NaN,72000,2017-06-25, Sales
+Isla,31,68000,,Marketing
+Jack,27,55000,2023-02-14, it
